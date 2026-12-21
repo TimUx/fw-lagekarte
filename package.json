@@ -42,7 +42,7 @@
     "@electron/asar": "4.3.4",
     "@playwright/test": "^1.65.1",
     "@vitest/coverage-v8": "^5.1.2",
-    "electron": "^45.7.0",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
     "jsdom": "^31.0.1",
     "playwright": "^1.65.1",
